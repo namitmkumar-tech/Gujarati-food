@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreeji Kathiyawadi Hub</title>
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: 20px auto; padding: 20px; text-align: center; }
+        h1 { color: #d35400; }
+        .veg-tag { background: #27ae60; color: white; padding: 4px 8px; font-size: 12px; border-radius: 3px; font-weight: bold; }
+        .menu-item { border: 1px solid #ddd; padding: 15px; margin: 10px 0; border-radius: 8px; background: #fafafa; }
+        button { background: #e67e22; color: white; border: none; padding: 10px 20px; font-weight: bold; border-radius: 4px; width: 100%; }
+    </style>
+</head>
+<body>
+    <h1>Shreeji Kathiyawadi Hub</h1>
+    <span class="veg-tag">● 100% PURE VEGETARIAN</span>
+    <br><br>
+    <div class="menu-item">
+        <h3>Methi Thepla</h3>
+        <button onclick="alert('Added to basket!')">Add to Basket</button>
+    </div>
+    <div class="menu-item">
+        <h3>Khaman Dhokla</h3>
+        <button onclick="alert('Added to basket!')">Add to Basket</button>
+    </div>
+</body>
+</html>
